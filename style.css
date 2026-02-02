@@ -1,0 +1,133 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.outer-container {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('background2.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    padding: 30px 50px;
+}
+
+header {
+    padding: 8px;
+    margin-bottom: 0px;
+}
+
+nav {
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    padding-left: 48px;
+    padding-right: 48px;
+    padding-top: 20px;
+    gap: 15px;
+    flex-direction: row;
+}
+
+nav a {
+    text-decoration: underline;
+    color: #eed5b5;
+    font-family: Brush Script MT, Brush Script Std, cursive;
+    font-weight: 400;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #b39268;
+}
+
+.outer-container h2 {
+    color: #eed5b5;
+    font-family: Brush Script MT, Brush Script Std, cursive;
+    font-weight: 400;
+    font-size: 35px;
+    text-decoration: underline;
+    margin-bottom: 15px;
+}
+
+.video {
+    display: grid;
+    padding: 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.song {
+    text-align: center;
+}
+
+.song p {
+    color: #eed5b5;
+    font-family: Brush Script MT, Brush Script Std, cursive;
+
+    font-size: 23px;
+}
+
+.song img {
+    height: 350px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #b39268;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.song img:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.8);
+}
+
+.audio {
+    display: grid;
+    padding: 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.songs img {
+    height: 350px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #b39268;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.songs img:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.8);
+}
+
+.songs {
+    text-align: center;
+}
+
+.songs p {
+    color: #eed5b5;
+    font-family: Brush Script MT, Brush Script Std, cursive;
+
+    font-size: 23px;
+}
+
+.about h3 {
+    margin-bottom: 9px;
+}
+
+.about {
+    color: #b39268;
+}
